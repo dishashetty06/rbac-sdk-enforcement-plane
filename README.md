@@ -10,8 +10,7 @@ Google Cloud Pub/Sub.
 
 ```bash
 pip install rbac-sdk        # from your package index
-# local dev:
-pip install -e .[test]
+
 ```
 
 ## Quick start
